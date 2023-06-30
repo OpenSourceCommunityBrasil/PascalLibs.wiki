@@ -8,4 +8,4 @@ Welcome to the PascalLibs wiki!
 
 # Dedicatória, agradecimentos e afins
 
-* [Menções]()
+* [Referências](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki/Referencias)
