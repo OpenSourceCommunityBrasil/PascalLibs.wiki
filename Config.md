@@ -56,9 +56,9 @@
 </tr>
 </table>
 
-### Exemplo antigo de uso para leitura:
+## Exemplos
 <details>
-<summary>código</summary>
+<summary>Exemplo antigo de uso para leitura:</summary>
 
 ```Delphi
 procedure </td>
@@ -107,7 +107,7 @@ end;
 ```
 </details>
 
-### Exemplo novo de uso para leitura:
+Exemplo de uso para leitura:
 ```Delphi
 procedure TfConfig.CarregaConfig;
 var
@@ -122,8 +122,7 @@ begin
 end;
 ```
 
-### Exemplo antigo de uso para gravação:
-<details> <summary> código </summary>
+<details> <summary> Exemplo antigo de uso para gravação: </summary>
 
 ```Delphi
 procedure TfConfig.SalvaConfig;
@@ -156,7 +155,7 @@ end;
 ```
 </details>
 
-### Exemplo novo de uso para gravação:
+Exemplo de uso para gravação:
 ```Delphi
 procedure TfConfig.SalvaConfig;
 var
