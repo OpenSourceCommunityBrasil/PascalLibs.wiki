@@ -2,12 +2,79 @@
 # Config
 ### units de criação de banco de dados de valores de configuração no padrão `chave:valor`
 
+<table>
+<tr>
+<th>Compatibilidade</th>
+<th>Classe</th>
+<th>Delphi</th>
+<th>Lazarus</th>
+</tr>
+<tr>
+<td>FireDAC</td>
+<td>Config.SQLite.FireDAC</td>
+<td>XE3+</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Zeos</td>
+<td>Config.SQLite.Zeos</td>
+<td>XE3+</td>
+<td>2.0+</td>
+</tr>
+</table>
+
+Recursos:
+<table>
+<tr>
+<th>Função</th>
+<th>Descrição</th>
+</tr>
+<tr>
+<td><b>getValue (pKey: string): string</b></td>
+<td>Retorna um valor baseado na chave <b><i>pKey</i></b> informada.</td>
+</tr>
+<tr>
+<td><b>UpdateConfig (aJSON: TJSONObject)</b></td>
+<td>Atualiza os dados ou grava novos baseados no <b><i>JSONObject</i></b> informado.</td>
+</tr>
+<tr>
+<td><b>UpdateConfig (aKey, aValue: string)</b></td>
+<td>Atualiza ou grava o par informado por parâmetro.</td>
+</tr>
+<tr>
+<td><b>LoadConfig : TJSONObject</b></td>
+<td>Instancia um objeto <b><i>TJSONObject</b></i> e devolve nele os dados.</td>
+</tr>
+<tr>
+<td><b>SaveForm(aForm: TForm)</b></td>
+<td>Varre o form indicado por parâmetro e salva no banco os dados onde a <b><i>chave</b></i> é o nome do controle e <b><i>valor</b></i> é a propriedade valorada dele.</td>
+</tr>
+<tr>
+<td><b>LoadForm(aForm: TForm)</b></td>
+<td>Varre o form indicado por parâmetro e altera a propriedade valorada do controle de acordo com o seu nome.</td>
+</tr>
+</table>
+
+### Exemplo antigo de uso para leitura:
+<details>
+<summary>código</summary>
+
+```Delphi
+procedure </td>
+</tr>
+</table>
+
 ### Exemplo antigo de uso para leitura:
 <details>
 <summary>código</summary>
 
 ```Delphi
 procedure TfConfig.CarregaConfig;
+var
+  cfg: TSQLiteConfig;
+  JSONObj: TJSONObject;
+  I, J: Integer;
+begiTfConfig.CarregaConfig;
 var
   cfg: TSQLiteConfig;
   JSONObj: TJSONObject;
