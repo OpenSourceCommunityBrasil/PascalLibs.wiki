@@ -1,6 +1,7 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki) \> Config
 # Config
-### units de criação de banco de dados de valores de configuração no padrão `chave:valor`
+
+### Units de criação de banco de dados de valores de configuração no padrão `chave:valor`
 
 <table>
 <tr>
@@ -23,7 +24,7 @@
 </tr>
 </table>
 
-Recursos:
+### Recursos:
 <table>
 <tr>
 <th>Função</th>
