@@ -1,5 +1,11 @@
 Welcome to the PascalLibs wiki!
 
+# Informações sobre as classes:
+
 * [Config](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki/Config)
 * DAC
 * [Format](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki/Format)
+
+# Dedicatória, agradecimentos e afins
+
+* [Menções]()
