@@ -56,18 +56,10 @@
 </tr>
 </table>
 
-## Exemplos
+### Exemplos:
+
 <details>
 <summary>Exemplo antigo de uso para leitura:</summary>
-
-```Delphi
-procedure </td>
-</tr>
-</table>
-
-### Exemplo antigo de uso para leitura:
-<details>
-<summary>código</summary>
 
 ```Delphi
 procedure TfConfig.CarregaConfig;
