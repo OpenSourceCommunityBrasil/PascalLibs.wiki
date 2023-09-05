@@ -4,24 +4,30 @@
 ### Units de criação de banco de dados de valores de configuração no padrão `chave:valor`
 
 <table>
-<tr>
-<th>Compatibilidade</th>
-<th>Classe</th>
-<th>Delphi</th>
-<th>Lazarus</th>
-</tr>
-<tr>
-<td>FireDAC</td>
-<td>Config.SQLite.FireDAC</td>
-<td>XE3+</td>
-<td>N/A</td>
-</tr>
-<tr>
-<td>Zeos</td>
-<td>Config.SQLite.Zeos</td>
-<td>XE3+</td>
-<td>2.0+</td>
-</tr>
+  <tr>
+    <th>Compatibilidade</th>
+    <th>Classe</th>
+    <th>Delphi</th>
+    <th>Lazarus</th>
+  </tr>
+  <tr>
+    <td>FireDAC</td>
+    <td>delphi\Config.SQLite.FireDAC</td>
+    <td>XE3+</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Zeos</td>
+    <td>delphi\Config.SQLite.Zeos</td>
+    <td>XE3+</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Zeos</td>
+    <td>lazarus\Config.SQLite.Zeos</td>
+    <td>N/A</td>
+    <td>2.0+</td>
+  </tr>
 </table>
 
 ### Recursos:
