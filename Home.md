@@ -6,7 +6,7 @@ Welcome to the PascalLibs wiki!
 * [DAC](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki/DAC)
 * DAO
 * [Format](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki/Format)
-* Log
+* [Log](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki/Log)
 
 # Dedicatória, agradecimentos e afins
 
