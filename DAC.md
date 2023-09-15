@@ -47,4 +47,54 @@ Tabela de compatibilidade Lazarus:
 </tr>
 </table>
 
+Requisitos dos itens do JSON de criação do banco:
+<table>
+  <tr>
+    <th>Parâmetro</th>
+    <th>Requerido</th>
+    <th>Descrição</th>
+  </tr>
+  <tr>
+    <th>dbserver</th>
+    <th>sim</th>
+    <td>endereço do servidor do banco de dados, pode ser IP ou DNS.</td>
+  </tr>
+  <tr>
+    <th>dbport</th>
+    <th>sim</th>
+    <td>porta do servidor de banco de dados, valor numérico inteiro.</td>
+  </tr>
+  <tr>
+    <th>dbuser</th>
+    <th>sim</th>
+    <td>usuário para autenticação no banco de dados.</td>
+  </tr>
+  <tr>
+    <th>dbpassword</th>
+    <th>sim</th>
+    <td>senha do usuário para autenticação no banco de dados.</td>
+  </tr>
+  <tr>
+    <th>banco</th>
+    <th>nao</th>
+    <td>nome do banco a ser conectado, pode ser informado posteriormente se o SGBD permitir.</td>
+  </tr>
+  <tr>
+    <th>schema</th>
+    <th>nao</th>
+    <td>schema do banco de dados, recurso do PostgresSQL, pode ser informado posteriormente.</td>
+  </tr>
+</table>
+
+```JSON
+{
+  "dbserver": "localhost",
+  "dbpoort": 1234,
+  "dbuser": "usuario",
+  "dbpassword": "senha",
+  "banco": "bancodedados",
+  "schema": "public"
+}
+```
+
 ### Exemplo de uso:
