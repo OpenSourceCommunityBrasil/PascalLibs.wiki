@@ -89,7 +89,7 @@ Requisitos dos itens do JSON de criação do banco:
 ```JSON
 {
   "dbserver": "localhost",
-  "dbpoort": 1234,
+  "dbport": 1234,
   "dbuser": "usuario",
   "dbpassword": "senha",
   "banco": "bancodedados",
