@@ -104,7 +104,7 @@ Tipos de formatos disponíveis:
     <th>9,999</th>
   </tr>
   <tr>
-    <th>Procentagem</th>
+    <th>Porcentagem</th>
     <th>9.999,99%</th>
   </tr>
   <tr>
