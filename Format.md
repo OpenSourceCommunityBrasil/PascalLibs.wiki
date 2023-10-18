@@ -31,7 +31,8 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
 </tr>
 </table>
 
-Tipos de formatos disponíveis:
+<details>
+<summary>Tipos de formatos disponíveis:</summary>
 <table>
   <tr>
     <th>Tipo</th>
@@ -135,6 +136,52 @@ obs: Na tabela acima:
 <br>'L' representa Letra, 
 <br>'#' representa qualquer caractere,
 <br>'A' representa caractere Alfanumérico (letra e/ou número)
+</details>
+<details>
+<summary>Funções da classe</summary>
+<table>
+  <tr>
+    <th>Função</th>
+    <th>Descrição</th>
+  </tr>
+  <tr>
+    <td>AlfaNumerico(aStr: string): string;</td>
+    <td>Devolve letras e números bem como caracteres acentuados.</td>
+  </tr>
+  <tr>
+    <td>Decimal(aStr: string): string;</td>
+    <td>Devolve somente números mantendo a formatação com separador de milhar e decimais, removendo os demais caracteres</td>
+  </tr>
+  <tr>
+    <td>Decimal(aStr: string; aPrecisao: integer): double;</td>
+    <td>Devolve somente números mantendo a formatação com separador de milhar e decimais, removendo os demais caracteres, com precisão de caracteres ajustável. Padrão: 2</td>
+  </tr>
+  <tr>
+    <td>Formatar(Formato: TFormato; Texto: string; ExtraArg: variant): string;</td>
+    <td>Formata o valor do "Texto" baseado no tipo de "Formato" definido. Alguns formatos precisam informar o ExtraArg para que a formatação seja correta. Exemplos abaixo</td>
+  </tr>
+  <tr>
+    <td>Inteiro(aStr: string): string;</td>
+    <td>Retorna valor formatado como inteiro positivo ou negativo</td>
+  </tr>
+  <tr>
+    <td>Primeiros(aStr: string; aDigitos: integer): string;</td>
+    <td>Devolve os primeiros 'aDigitos' contidos no texto</td>
+  </tr>
+  <tr>
+    <td>RemoveAcentos(aStr: string): string;</td>
+    <td>Devolve o texto sem acentuação mantendo os outros caracteres.</td>
+  </tr>
+  <tr>
+    <td>SomenteNumero(aStr: string): string;</td>
+    <td>Devolve somente os números contidos no texto.</td>
+  </tr>
+  <tr>
+    <td>Ultimos(aStr: string; aDigitos: integer): string;</td>
+    <td>Devolve os últimos 'aDigitos' contidos no texto.</td>
+  </tr>
+</table>
+</details>
 
 # Exemplos de Uso
 
