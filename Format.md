@@ -255,7 +255,8 @@ end;
 
 Atribuição sem classHelper:
 
-⚠ Note que algumas informações foram inseridas com erro nos params para indicar que a classe consegue aproveitar somente a parte que interessa e formatar
+> ⚠ Note que algumas informações foram inseridas com erro nos params para indicar que a classe consegue aproveitar somente a parte que interessa e formatar
+
 ```Delphi
   Edit1.Text := Formato.Formatar(&Date, '18-10.2023'); // ele vai corrigir o dado inserido e converter pra data
   Edit1.Text := Formato.Formatar(Bits, '1321687465143251968541981');
