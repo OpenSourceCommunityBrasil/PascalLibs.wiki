@@ -5,33 +5,23 @@
 
 <table>
   <tr>
-    <th>Compatibilidade</th>
-    <th>Classe</th>
-    <th>Delphi</th>
-    <th>Lazarus</th>
+    <th>DataSet Engine</th>
+    <th>Versão Delphi</th>
+    <th>Versão Lazarus</th>
   </tr>
   <tr>
     <td>FireDAC</td>
-    <td>delphi\Config.SQLite.FireDAC</td>
     <td>XE3+</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td>SQLDB</td>
-    <td>lazarus\config.sqlite.sqldb.pas</td>
     <td>N/A</td>
     <td>2.0+</td>
   </tr>
   <tr>
     <td>Zeos</td>
-    <td>delphi\Config.SQLite.Zeos</td>
     <td>XE3+</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>Zeos</td>
-    <td>lazarus\config.sqlite.zeos.pas</td>
-    <td>N/A</td>
     <td>2.0+</td>
   </tr>
 </table>
