@@ -1,7 +1,7 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki) \> Format
 > [!WARNING] 
 > Na versão 11.3.1 do Delphi existe um problema interno no FMX Android que embaralha os dígitos, como é possível conferir aqui: [RSP-41245](https://quality.embarcadero.com/browse/RSP-41245)
-> Para resolver isso basta não utilizar o OnTyping mas usar o onExit para formatar os dígitos e no onEnter faz o edit remover a formatação com a função SomenteNumero
+> Para resolver isso basta não utilizar o OnTyping mas usar o onExit para formatar os dígitos e no onEnter faz o edit remover a formatação com a função SomenteNumero ou AlfaNumerico
 
 # Descrição e Informações gerais
 Classes para auxiliar a formatação de valores em campos de texto e rótulos para o usuário. Testado no Delphi 10.3.3, 10.4.2 e 11.2, outras versões podem funcionar.
@@ -39,6 +39,10 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
   <tr>
     <th>Tipo</th>
     <th>Formato</th>
+  </tr>
+  <tr>
+    <th>None</th>
+    <th>Remove os caracteres especiais e <br> devolve texto sem formatação</th>
   </tr>
   <tr>
     <th>Data (dia/mês/ano)</th>
