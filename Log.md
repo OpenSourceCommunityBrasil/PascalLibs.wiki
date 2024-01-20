@@ -1,11 +1,11 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki) \> Log
 # Log
 
-### Units de criação de arquivo de log em banco SQLite
+### Units de criação de arquivo de log em banco SQLite ou arquivo
 
 <table>
   <tr>
-    <th>Compatibilidade</th>
+    <th>Compatibilidade SQLite</th>
     <th>Classe</th>
     <th>Delphi</th>
     <th>Lazarus</th>
@@ -19,3 +19,11 @@
 </table>
 
 ### Exemplo de uso:
+SQLite:
+```Delphi
+
+```
+Arquivo:
+```Delphi
+  TLog.Log('Secao', 'valor a ser logado', 'meuarquivo.txt');
+```
