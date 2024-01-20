@@ -3,9 +3,10 @@
 
 ### Units de criação de arquivo de log em banco SQLite ou arquivo
 
+Tabela de compatibilidade do SQLite
 <table>
   <tr>
-    <th>Compatibilidade SQLite</th>
+    <th>Componente DAC</th>
     <th>Classe</th>
     <th>Delphi</th>
     <th>Lazarus</th>
