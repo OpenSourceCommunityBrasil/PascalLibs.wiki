@@ -37,6 +37,18 @@
 <td>Retorna um valor baseado na chave <b><i>pKey</i></b> informada.</td>
 </tr>
 <tr>
+<td><b>ClearDatabase</b></td>
+<td>Deleta todos os dados e refaz o banco de dados de config.</td>
+</tr>
+<tr>
+<td><b>LoadConfig : TJSONObject</b></td>
+<td>Instancia um objeto <b><i>TJSONObject</b></i> e devolve nele os dados.</td>
+</tr>
+<tr>
+<td><b>LoadForm(aForm: TForm)</b></td>
+<td>Varre o form indicado por parâmetro e altera a propriedade valorada do controle de acordo com o seu nome.</td>
+</tr>
+<tr>
 <td><b>UpdateConfig (aJSON: TJSONObject)</b></td>
 <td>Atualiza os dados ou grava novos baseados no <b><i>JSONObject</i></b> informado.</td>
 </tr>
@@ -45,16 +57,8 @@
 <td>Atualiza ou grava o par informado por parâmetro.</td>
 </tr>
 <tr>
-<td><b>LoadConfig : TJSONObject</b></td>
-<td>Instancia um objeto <b><i>TJSONObject</b></i> e devolve nele os dados.</td>
-</tr>
-<tr>
 <td><b>SaveForm(aForm: TForm)</b></td>
 <td>Varre o form indicado por parâmetro e salva no banco os dados onde a <b><i>chave</b></i> é o nome do controle e <b><i>valor</b></i> é a propriedade valorada dele.</td>
-</tr>
-<tr>
-<td><b>LoadForm(aForm: TForm)</b></td>
-<td>Varre o form indicado por parâmetro e altera a propriedade valorada do controle de acordo com o seu nome.</td>
 </tr>
 </table>
 
