@@ -19,6 +19,12 @@ Tabela de compatibilidade Delphi:
 </tr>
 <tr>
   <td>FireDAC</td>
+  <td>MySQL</td>
+  <td>DAC.MySQL.FireDAC</td>
+  <td>XE3+</td>
+</tr>
+<tr>
+  <td>FireDAC</td>
   <td>PostgreSQL</td>
   <td>DAC.Postgres.FireDAC</td>
   <td>XE3+</td>
