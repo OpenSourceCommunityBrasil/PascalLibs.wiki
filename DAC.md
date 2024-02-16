@@ -13,7 +13,7 @@ Tabela de compatibilidade Delphi:
 </tr>
 <tr>
   <td>FireDAC</td>
-  <td>FireBird</td>
+  <td>Firebird</td>
   <td>DAC.Firebird.FireDAC</td>
   <td>XE3+</td>
 </tr>
@@ -31,6 +31,18 @@ Tabela de compatibilidade Delphi:
 </tr>
 <tr>
   <td>Zeos</td>
+  <td>Firebird</td>
+  <td>DAC.Firebird.Zeos</td>
+  <td>XE3+</td>
+</tr>
+<tr>
+  <td>Zeos</td>
+  <td>MySQL</td>
+  <td>DAC.MySQL.Zeos</td>
+  <td>XE3+</td>
+</tr>
+<tr>
+  <td>Zeos</td>
   <td>PostgreSQL</td>
   <td>DAC.Postgres.Zeos</td>
   <td>XE3+</td>
@@ -44,6 +56,18 @@ Tabela de compatibilidade Lazarus:
   <th>Banco de Dados</th>
   <th>Classe</th>
   <th>Lazarus</th>
+</tr>
+<tr>
+  <td>Zeos</td>
+  <td>Firebird</td>
+  <td>DAC.Firebird.Zeos</td>
+  <td>2.0+</td>
+</tr>
+<tr>
+  <td>Zeos</td>
+  <td>MySQL</td>
+  <td>DAC.MySQL.Zeos</td>
+  <td>2.0+</td>
 </tr>
 <tr>
   <td>Zeos</td>
