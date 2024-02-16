@@ -9,7 +9,7 @@ Tabela de compatibilidade Delphi:
   <th>ComponenteDAC</th>
   <th>Banco de Dados</th>
   <th>Classe</th>
-  <th>Delphi</th>
+  <th>Versão</th>
 </tr>
 <tr>
   <td>FireDAC</td>
@@ -55,7 +55,7 @@ Tabela de compatibilidade Lazarus:
   <th>Componente DAC</th>
   <th>Banco de Dados</th>
   <th>Classe</th>
-  <th>Lazarus</th>
+  <th>Versão</th>
 </tr>
 <tr>
   <td>Zeos</td>
