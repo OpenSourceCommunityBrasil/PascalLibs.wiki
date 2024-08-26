@@ -11,3 +11,7 @@ Welcome to the PascalLibs wiki!
 # Dedicatória, agradecimentos e afins
 
 * [Referências](https://github.com/OpenSourceCommunityBrasil/PascalLibs/wiki/Referencias)
+
+# Changelogs
+
+* [Release 1](/Changelog)
