@@ -14,4 +14,4 @@ Welcome to the PascalLibs wiki!
 
 # Changelogs
 
-* [Release 1](/Changelog)
+* [Release 1](Changelog)
