@@ -3,28 +3,11 @@
 
 ### Units de criação de banco de dados de valores de configuração no padrão `chave:valor`
 
-<table>
-  <tr>
-    <th>DataSet Engine</th>
-    <th>Versão Delphi</th>
-    <th>Versão Lazarus</th>
-  </tr>
-  <tr>
-    <td>FireDAC</td>
-    <td>XE3+</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>SQLDB</td>
-    <td>N/A</td>
-    <td>2.0+</td>
-  </tr>
-  <tr>
-    <td>Zeos</td>
-    <td>XE3+</td>
-    <td>2.0+</td>
-  </tr>
-</table>
+| DataSet Engine | Versão Delphi | Versão Lazarus |
+|----------------|:-------------:|:--------------:|
+| FireDAC | XE3+ | N/A |
+| SQLDB | N/A | 2.0+ |
+| Zeos | XE3+ | 2.0+ |
 
 ### Recursos:
 <table>
