@@ -89,6 +89,7 @@ end;
 </details>
 
 Exemplo de uso para leitura:
+
 1)
 ```Delphi
 procedure TfConfig.CarregaConfig;
@@ -149,6 +150,7 @@ end;
 </details>
 
 Exemplo de uso para gravação:
+
 1)
 ```Delphi
 procedure TfConfig.SalvaConfig;
