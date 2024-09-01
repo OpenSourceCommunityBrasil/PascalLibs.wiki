@@ -9,43 +9,50 @@ Tabela de compatibilidade Delphi:
   <th>ComponenteDAC</th>
   <th>Banco de Dados</th>
   <th>Classe</th>
-  <th>Versão</th>
+  <th>Versão IDE</th>
+  <th>Versão PascalLibs</th>
 </tr>
 <tr>
   <td>FireDAC</td>
   <td>Firebird</td>
   <td>DAC.Firebird.FireDAC</td>
   <td>XE3+</td>
+  <td>1.0</td>
 </tr>
 <tr>
   <td>FireDAC</td>
   <td>MySQL</td>
   <td>DAC.MySQL.FireDAC</td>
   <td>XE3+</td>
+  <td>1.0</td>
 </tr>
 <tr>
   <td>FireDAC</td>
   <td>PostgreSQL</td>
   <td>DAC.Postgres.FireDAC</td>
   <td>XE3+</td>
+  <td>1.0</td>
 </tr>
 <tr>
   <td>Zeos</td>
   <td>Firebird</td>
   <td>DAC.Firebird.Zeos</td>
   <td>XE3+</td>
+  <td>1.0</td>
 </tr>
 <tr>
   <td>Zeos</td>
   <td>MySQL</td>
   <td>DAC.MySQL.Zeos</td>
   <td>XE3+</td>
+  <td>1.0</td>
 </tr>
 <tr>
   <td>Zeos</td>
   <td>PostgreSQL</td>
   <td>DAC.Postgres.Zeos</td>
   <td>XE3+</td>
+  <td>1.0</td>
 </tr>
 </table>
 
@@ -55,25 +62,50 @@ Tabela de compatibilidade Lazarus:
   <th>Componente DAC</th>
   <th>Banco de Dados</th>
   <th>Classe</th>
-  <th>Versão</th>
+  <th>Versão IDE</th>
+  <th>Versão PascalLibs</th>
+</tr>
+<tr>
+  <td>SQLDB</td>
+  <td>Firebird</td>
+  <td>DAC.Firebird.SQLDB</td>
+  <td>2.0+</td>
+  <td>1.0</td>
+</tr>
+<tr>
+  <td>SQLDB</td>
+  <td>MySQL</td>
+  <td>DAC.MySQL.SQLDB</td>
+  <td>2.0+</td>
+  <td>1.0</td>
+</tr>
+<tr>
+  <td>SQLDB</td>
+  <td>PostgreSQL</td>
+  <td>DAC.Postgres.SQLDB</td>
+  <td>2.0+</td>
+  <td>1.0</td>
 </tr>
 <tr>
   <td>Zeos</td>
   <td>Firebird</td>
   <td>DAC.Firebird.Zeos</td>
   <td>2.0+</td>
+  <td>1.0</td>
 </tr>
 <tr>
   <td>Zeos</td>
   <td>MySQL</td>
   <td>DAC.MySQL.Zeos</td>
   <td>2.0+</td>
+  <td>1.0</td>
 </tr>
 <tr>
   <td>Zeos</td>
   <td>PostgreSQL</td>
   <td>DAC.Postgres.Zeos</td>
   <td>2.0+</td>
+  <td>1.0</td>
 </tr>
 </table>
 
