@@ -284,7 +284,7 @@ Atribuição sem classHelper:
   Edit1.Text := Formato.Formatar(Telefone, '11912341234 Liga pra mim, meu coração vai te esperar...');
   Edit1.Text := Formato.Formatar(TituloEleitor, '11112222333344');
   Edit1.Text := Formato.Formatar(Valor, 'Precinho de banana 1,99');
-  Edit1.Text := Formato.Formatar(VeiculoMercosul, 'NFS4UND'); // aqui precisa ser o texto próprio da placa pois aceita caracteres alfanuméricos
+  Edit1.Text := Formato.Formatar(VeiculoMercosul, 'N4SUND'); // aqui precisa ser o texto próprio da placa pois aceita caracteres alfanuméricos
   Edit1.Text := Formato.Formatar(VeiculoTradicional, 'BRA-1234 Fuscão preto'); // aqui também
 ```
 </details>
