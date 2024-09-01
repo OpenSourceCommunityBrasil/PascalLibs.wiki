@@ -108,7 +108,7 @@ end;
 
 </td><td>
 
-```Delphi
+```Delphi 
 procedure TfConfig.CarregaConfig;
 begin
   with TSQLiteConfig.Create do
