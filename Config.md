@@ -56,11 +56,6 @@ var
   cfg: TSQLiteConfig;
   JSONObj: TJSONObject;
   I, J: Integer;
-begiTfConfig.CarregaConfig;
-var
-  cfg: TSQLiteConfig;
-  JSONObj: TJSONObject;
-  I, J: Integer;
 begin
   cfg := TSQLiteConfig.Create;
   JSONObj := cfg.LoadConfig;
@@ -90,7 +85,13 @@ end;
 
 Exemplo de uso para leitura:
 
-1)
+<table>
+<tr>
+  <th>Exemplo 1</th>
+  <th>Exemplo 2</th>
+</tr>
+<tr><td>
+
 ```Delphi
 procedure TfConfig.CarregaConfig;
 var
@@ -104,9 +105,11 @@ begin
   end;
 end;
 ```
-2)
+
+</td><td>
+
 ```Delphi
-procedure TfConfig.SalvaConfig;
+procedure TfConfig.CarregaConfig;
 begin
   with TSQLiteConfig.Create do
   begin
@@ -115,6 +118,9 @@ begin
   end;
 end;
 ```
+
+</td>
+</table>
 
 <details> <summary> Exemplo antigo de uso para gravação: </summary>
 
@@ -151,7 +157,13 @@ end;
 
 Exemplo de uso para gravação:
 
-1)
+<table>
+<tr>
+  <th>Exemplo 1</th>
+  <th>Exemplo 2</th>
+</tr>
+<tr><td>
+
 ```Delphi
 procedure TfConfig.SalvaConfig;
 var
@@ -165,7 +177,9 @@ begin
   end;
 end;
 ```
-2)
+
+</td><td>
+
 ```Delphi
 procedure TfConfig.SalvaConfig;
 begin
@@ -176,3 +190,6 @@ begin
   end;
 end;
 ```
+
+</td>
+</table>
