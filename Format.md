@@ -8,30 +8,118 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
 
 ## Compatibilidade
 <table>
-<tr>
-<th>Framework</th>
-<th>Classe</th>
-<th>Versão do Delphi</th>
-<th>Lazarus</th>
-</tr>
-<tr>
-<td>Firemonkey (FMX)</td>
-<td>FMXFormat</td>
-<td>XE3+</td>
-<td>N/A</td>
-</tr>
-<tr>
-<td>VCL</td>
-<td>VCLFormat</td>
-<td>7+</td>
-<td>N/A</td>
-</tr>
-<tr>
-<td>Lazarus (LCL)</td>
-<td>lclformat</td>
-<td>N/A</td>
-<td>2.0+</td>
-</tr>
+    <tr>
+    <th rowspan="4">Framework</th>
+    <th rowspan="4">Classe</th>
+    <th colspan="8">Versão do Delphi</th>
+    </tr>
+    <tr>
+        <td>-</td>
+        <td>7</td>
+        <td>8</td>
+        <td>2005</td>
+        <td>2006</td>
+        <td>2007</td>
+        <td>2009</td>
+        <td>2010</td>
+    </tr>
+    <tr>
+        <td>XE</td>
+        <td>XE2</td>
+        <td>XE3</td>
+        <td>XE4</td>
+        <td>XE5</td>
+        <td>XE6</td>
+        <td>XE7</td>
+        <td>XE8</td>
+    </tr>
+        <td>10.0</td>
+        <td>10.1</td>
+        <td>10.2</td>
+        <td>10.3</td>
+        <td>10.4</td>
+        <td>11.3</td>
+        <td>12.2</td>
+    </tr>
+    <tr>
+        <td rowspan="3">Firemonkey (FMX)</td>
+        <td rowspan="3">FMXFormat</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+    </tr>
+    <tr>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+    </tr>
+    <tr>
+        <td>❔</td>
+        <td>❔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+    </tr>
+    <tr>
+        <td rowspan="3">VCL</td>
+        <td rowspan="3">VCLFormat</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        </tr><tr>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        </tr>
+        <tr>
+        <td>❔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        </tr>
+    </tr>
+    <tr>
+        <th rowspan="2">Framework</th>
+        <th rowspan="2">Classe</th>
+        <th colspan="8">Versão do Lazarus</th>
+    </tr>
+    <tr>
+        <td colspan="3"> < 2.0</td>
+        <td colspan="3"> 2.0 ~ 2.9</td>
+        <td colspan="2"> 3.0+</td>
+    </tr>
+    <tr>
+        <td>LCL</td>
+        <td>lclformat</td>
+        <td align="center" colspan="3">❔</td>
+        <td align="center" colspan="3">✔</td>
+        <td align="center" colspan="2">✔</td>
+    </tr>
 </table>
 
 <details>
