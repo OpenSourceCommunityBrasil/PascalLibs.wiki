@@ -8,6 +8,24 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
 
 ## Compatibilidade
 <table>
+<tr>
+  <th>Símbolo</th>
+  <th>Significado</th>
+</tr>
+<tr>
+  <td>❌</td>
+  <td>Incompatível</td>
+</tr>
+<tr>
+  <td>❔</td>
+  <td>Não testado</td>
+</tr>
+<tr>
+  <td>✔</td>
+  <td>Compatível</td>
+</tr>
+</table>
+<table>
     <tr>
     <th rowspan="4">Framework</th>
     <th rowspan="4">Classe</th>
