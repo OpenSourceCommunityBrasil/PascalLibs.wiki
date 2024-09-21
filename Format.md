@@ -12,10 +12,7 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
 <th>Framework</th>
 <th>Classe</th>
 <th>Versão do Delphi</th>
-</tr>
-<tr>
-  <td></td>
-<td></td>
+<th>Lazarus</th>
 </tr>
 <tr>
 <td>Firemonkey (FMX)</td>
