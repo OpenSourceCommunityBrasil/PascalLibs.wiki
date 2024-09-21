@@ -4,14 +4,18 @@
 > Para resolver isso basta não utilizar o OnTyping mas usar o onExit para formatar os dígitos e no onEnter faz o edit remover a formatação com a função SomenteNumero ou AlfaNumerico
 
 # Descrição e Informações gerais
-Classes para auxiliar a formatação de valores em campos de texto e rótulos para o usuário. Testado no Delphi 10.3.3, 10.4.2 e 11.2, outras versões podem funcionar.
+Classes para auxiliar a formatação de valores em campos de texto e rótulos para o usuário, de acordo com o framework da IDE.
 
+## Compatibilidade
 <table>
 <tr>
 <th>Framework</th>
 <th>Classe</th>
-<th>Delphi</th>
-<th>Lazarus</th>
+<th>Versão do Delphi</th>
+</tr>
+<tr>
+  <td></td>
+<td></td>
 </tr>
 <tr>
 <td>Firemonkey (FMX)</td>
