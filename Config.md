@@ -3,13 +3,148 @@
 
 ### Units de criação de banco de dados de valores de configuração no padrão `chave:valor`
 
-| DataSet Engine | Versão Delphi | Versão Lazarus |
-|----------------|:-------------:|:--------------:|
-| FireDAC | XE3+ | N/A |
-| SQLDB | N/A | 2.0+ |
-| Zeos | XE3+ | 2.0+ |
+## Compatibilidade
+<table>
+<tr>
+  <th>Símbolo</th>
+  <th>Significado</th>
+</tr>
+<tr>
+  <td>❌</td>
+  <td>Incompatível</td>
+</tr>
+<tr>
+  <td>❔</td>
+  <td>Não testado</td>
+</tr>
+<tr>
+  <td>✔</td>
+  <td>Compatível</td>
+</tr>
+</table>
+<table>
+    <tr>
+    <th rowspan="4">Componente DAC</th>
+    <th rowspan="4">Classe</th>
+    <th colspan="8">Versão do Delphi</th>
+    </tr>
+    <tr>
+        <td>-</td>
+        <td>7</td>
+        <td>8</td>
+        <td>2005</td>
+        <td>2006</td>
+        <td>2007</td>
+        <td>2009</td>
+        <td>2010</td>
+    </tr>
+    <tr>
+        <td>XE</td>
+        <td>XE2</td>
+        <td>XE3</td>
+        <td>XE4</td>
+        <td>XE5</td>
+        <td>XE6</td>
+        <td>XE7</td>
+        <td>XE8</td>
+    </tr>
+        <td>10.0</td>
+        <td>10.1</td>
+        <td>10.2</td>
+        <td>10.3</td>
+        <td>10.4</td>
+        <td>11.3</td>
+        <td>12.2</td>
+    </tr>
+    <tr>
+        <td rowspan="3">FireDAC</td>
+        <td rowspan="3">Config.SQLite.FireDAC</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❌</td>
+    </tr>
+    <tr>
+        <td>❌</td>
+        <td>❌</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+    </tr>
+    <tr>
+        <td>❔</td>
+        <td>❔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+    </tr>
+    <tr>
+        <td rowspan="3">Zeos</td>
+        <td rowspan="3">Config.SQLite.Zeos</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        </tr><tr>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❔</td>
+        </tr>
+        <tr>
+        <td>❔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        <td>✔</td>
+        </tr>
+    </tr>
+    <tr>
+        <th rowspan="2">Componente DAC</th>
+        <th rowspan="2">Classe</th>
+        <th colspan="8">Versão do Lazarus</th>
+    </tr>
+    <tr>
+        <td colspan="3"> < 2.0</td>
+        <td colspan="3"> 2.0 ~ 2.9</td>
+        <td colspan="2"> 3.0+</td>
+    </tr>
+    <tr>
+        <td>SQLDB</td>
+        <td>Config.SQLite.SQLDB</td>
+        <td align="center" colspan="3">❔</td>
+        <td align="center" colspan="3">✔</td>
+        <td align="center" colspan="2">✔</td>
+    </tr>
+    <tr>
+        <td>Zeos</td>
+        <td>Config.SQLite.Zeos</td>
+        <td align="center" colspan="3">❔</td>
+        <td align="center" colspan="3">✔</td>
+        <td align="center" colspan="2">✔</td>
+    </tr>
+</table>
 
-### Recursos:
+## Recursos:
 <table>
 <tr>
 <th>Função</th>
@@ -49,8 +184,7 @@
 
 <details>
 <summary>Exemplo antigo de uso para leitura:</summary>
-
-```Delphi
+<pre lang="pascal">
 procedure TfConfig.CarregaConfig;
 var
   cfg: TSQLiteConfig;
@@ -80,7 +214,7 @@ begin
     cfg.Free;
   end;
 end;
-```
+</pre>
 </details>
 
 Exemplo de uso para leitura:
@@ -91,8 +225,7 @@ Exemplo de uso para leitura:
   <th>Exemplo 2</th>
 </tr>
 <tr><td>
-
-```Delphi
+<pre lang="pascal">
 procedure TfConfig.CarregaConfig;
 var
   cfg: TSQLiteConfig;
@@ -104,12 +237,9 @@ begin
     cfg.Free;
   end;
 end;
-```
-
+</pre>
 </td><td>
-
-```Delphi 
-procedure TfConfig.CarregaConfig;
+<pre lang="pascal">procedure TfConfig.CarregaConfig;
 begin
   with TSQLiteConfig.Create do
   begin
@@ -117,14 +247,12 @@ begin
     Free;
   end;
 end;
-```
-
+</pre>
 </td>
 </table>
 
 <details> <summary> Exemplo antigo de uso para gravação: </summary>
-
-```Delphi
+<pre lang="pascal">
 procedure TfConfig.SalvaConfig;
 var
   cfg: TSQLiteConfig;
@@ -152,7 +280,7 @@ begin
     cfg.Free;
   end;
 end;
-```
+</pre>
 </details>
 
 Exemplo de uso para gravação:
@@ -163,8 +291,7 @@ Exemplo de uso para gravação:
   <th>Exemplo 2</th>
 </tr>
 <tr><td>
-
-```Delphi
+<pre lang="pascal">
 procedure TfConfig.SalvaConfig;
 var
   cfg: TSQLiteConfig;
@@ -176,11 +303,9 @@ begin
     cfg.Free;
   end;
 end;
-```
-
+</pre>
 </td><td>
-
-```Delphi
+<pre lang="pascal">
 procedure TfConfig.SalvaConfig;
 begin
   with TSQLiteConfig.Create do
@@ -189,7 +314,6 @@ begin
     Free;
   end;
 end;
-```
-
+</pre>
 </td>
 </table>
