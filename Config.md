@@ -88,7 +88,7 @@
         <td>✔</td>
     </tr>
     <tr>
-        <td rowspan="3">Zeos</td>
+        <td rowspan="3">Zeos 8</td>
         <td rowspan="3">Config.SQLite.Zeos</td>
         <td>❔</td>
         <td>❔</td>
@@ -136,7 +136,7 @@
         <td align="center" colspan="2">✔</td>
     </tr>
     <tr>
-        <td>Zeos</td>
+        <td>Zeos 8</td>
         <td>Config.SQLite.Zeos</td>
         <td align="center" colspan="3">❔</td>
         <td align="center" colspan="3">✔</td>
