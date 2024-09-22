@@ -144,103 +144,128 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
 <summary>Tipos de formatos disponíveis:</summary>
 <table>
   <tr>
-    <th>Tipo</th>
+    <th>Tipo anterior</th>
+    <th>Novo tipo</th>
     <th>Formato</th>
   </tr>
   <tr>
     <th>None</th>
+    <th>tfNenhum</th>
     <th>Remove os caracteres especiais e <br> devolve texto sem formatação</th>
   </tr>
   <tr>
-    <th>Data (dia/mês/ano)</th>
-    <th>99/99/9999</th>
+    <th>&Data</th>
+    <th>tfData</th>
+    <th>99/99/9999 (dia/mês/ano)</th>
   </tr>
   <tr>
     <th>CEP</th>
+    <th>tfCEP</th>
     <th>99.999-999</th>
   </tr>
   <tr>
     <th>CEST</th>
+    <th>tfCEST</th>
     <th>99.999.99</th>
   </tr>
   <tr>
     <th>CFOP</th>
+    <th>tfCFOP</th>
     <th>9.999</th>
   </tr>
   <tr>
     <th>CNH</th>
+    <th>tfCNH</th>
     <th>AAAAAAAAAAA</th>
   </tr>
   <tr>
     <th>CNPJ</th>
+    <th>tfCNPJ</th>
     <th>99.999.999/9999-99</th>
   </tr>
   <tr>
-    <th>CNPJorCPF (Dinâmico)</th>
-    <th>utiliza formato CPF ou CNPJ <br> baseado no total de dígitos</th>
+    <th>CNPJorCPF</th>
+    <th>tfCPFCNPJ</th>
+    <th>utiliza formato CPF ou CNPJ (Dinâmico) <br> baseado no total de dígitos</th>
   </tr>
   <tr>
     <th>CPF</th>
+    <th>tfCPF</th>
     <th>999.999.999-99</th>
   </tr>
   <tr>
     <th>CREA</th>
+    <th>tfCREA</th>
     <th>999999999-9</th>
   </tr>
   <tr>
     <th>CRM</th>
+    <th>tfCRM</th>
     <th>CRM/LL 999999</th>
   </tr>
   <tr>
     <th>Dinheiro</th>
+    <th>tfDinheiro</th>
     <th>R$ 9.999,99</th>
   </tr>
   <tr>
     <th>Hora</th>
+    <th>tfHora</th>
     <th>99:99:99</th>
   </tr>
   <tr>
     <th>HoraCurta</th>
+    <th>tfHoraCurta</th>
     <th>99:99</th>
   </tr>
   <tr>
-    <th>Inscrição Estadual (diferente por estado)</th>
-    <th>999.999.999/9999 (MG)</th>
+    <th>InscricaoEstadual</th>
+    <th>tfInscricaoEstadual</th>
+    <th>999.999.999/9999 (diferente por estado)(MG)</th>
   </tr>
   <tr>
     <th>NCM</th>
+    <th>tfNCM</th>
     <th>9999.99.99</th>
   </tr>
   <tr>
     <th>OAB</th>
+    <th>tfOAB</th>
     <th>LL999999</th>
   </tr>
   <tr>
     <th>Peso</th>
+    <th>tfPeso</th>
     <th>9,999</th>
   </tr>
   <tr>
     <th>Porcentagem</th>
+    <th>tfPorcentagem</th>
     <th>9.999,99%</th>
   </tr>
   <tr>
-    <th>Telefone (Dinâmico)</th>
-    <th>(99) 9999-9999 ou (99) 99999-9999</th>
+    <th>Telefone</th>
+    <th>tfTelefone</th>
+    <th>(99) 9999-9999 ou (99) 99999-9999 (dinâmico)</th>
   </tr>
   <tr>
-    <th>Título Eleitor</th>
+    <th>TituloEleitor</th>
+    <th>tfTituloEleitor</th>
     <th>9999 9999 9999 99</th>
   </tr>
   <tr>
     <th>Valor</th>
+    <th>tfValor</th>
     <th>9.999,99</th>
   </tr>
   <tr>
-    <th>Veículo Mercosul (placa)</th>
+    <th>VeiculoMercosul</th>
+    <th>tfVeiculoMercosul</th>
     <th>AAAAAAA</th>
   </tr>
   <tr>
-    <th>Veículo Tradicional (placa)</th>
+    <th>VeiculoTradicional</th>
+    <th>tfVeiculoTradicional</th>
     <th>LLL-9999</th>
   </tr>
 </table>
@@ -260,6 +285,10 @@ obs: Na tabela acima:
   <tr>
     <td>AlfaNumerico(aStr: string): string;</td>
     <td>Devolve letras e números bem como caracteres acentuados.</td>
+  </tr>
+  <tr>
+    <td>BandeiraCartao(aCartao: string): string;</td>
+    <td>Retorna o nome da bandeira do cartão baseado nos dígitos 'aCartao' informados.</td>
   </tr>
   <tr>
     <td>Decimal(aStr: string): string;</td>
@@ -292,6 +321,14 @@ obs: Na tabela acima:
   <tr>
     <td>Ultimos(aStr: string; aDigitos: integer): string;</td>
     <td>Devolve os últimos 'aDigitos' contidos no texto.</td>
+  </tr>
+  <tr>
+    <td>ValidaCPF(aCPF: string): boolean;</td>
+    <td>Retorna true se o 'aCPF' informado possuir um formato válido.</td>
+  </tr>
+  <tr>
+    <td>ValidaCNPJ(aCPNJ: string): boolean;</td>
+    <td>Retorna true se o 'aCNPJ' informado possuir um formato válido.</td>
   </tr>
 </table>
 </details>
