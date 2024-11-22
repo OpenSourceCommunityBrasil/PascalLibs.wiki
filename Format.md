@@ -159,6 +159,11 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
     <th>99/99/9999 (dia/mês/ano)</th>
   </tr>
   <tr>
+    <th>---</th>
+    <th>tfCartao</th>
+    <th>9999 9999 9999 9999</th>
+  </tr>
+  <tr>
     <th>CEP</th>
     <th>tfCEP</th>
     <th>99.999-999</th>
