@@ -412,28 +412,29 @@ Atribuição sem classHelper:
 > ⚠ Note que algumas informações foram inseridas com erro nos params para indicar que a classe consegue aproveitar somente a parte que interessa e formatar
 
 ```Delphi
-  Edit1.Text := Formato.Formatar(&Date, '18-10.2023'); // ele vai corrigir o dado inserido e converter pra data
-  Edit1.Text := Formato.Formatar(Bits, '1321687465143251968541981');
-  Edit1.Text := Formato.Formatar(CEP, '11,001/970'); 
-  Edit1.Text := Formato.Formatar(CEST, 'abacaxi 9900011');
-  Edit1.Text := Formato.Formatar(CFOP, 'suco de caju 1234');
-  Edit1.Text := Formato.Formatar(CNH, '1234789AB56');
-  Edit1.Text := Formato.Formatar(CNPJ, '99333222555544 s/a');
-  Edit1.Text := Formato.Formatar(CPF, 'Foragido 11122217113');
-  Edit1.Text := Formato.Formatar(CREA, '1112223334 Pedreiro');
-  Edit1.Text := Formato.Formatar(CRM, 'Dr Braulio 123456', TUF.RJ);
-  Edit1.Text := Formato.Formatar(Dinheiro, 'Devo a mim mesmo 123456');
-  Edit1.Text := Formato.Formatar(Hora, 'Está atrasado em 123456');
-  Edit1.Text := Formato.Formatar(HoraCurta, 'Hora do Chá 0420');
-  Edit1.Text := Formato.Formatar(InscricaoEstadual, '111222333444', TUF.SP);
-  Edit1.Text := Formato.Formatar(NCM, 'Mercadoria que paga menos: 12342233');
-  Edit1.Text := Formato.Formatar(OAB, 'Pra você é DR. 234567', TUF.DF);
-  Edit1.Text := Formato.Formatar(Peso, 'Tenho que emagrecer 1234 KG');
-  Edit1.Text := Formato.Formatar(Porcentagem, 'Imposto de 999,99');
-  Edit1.Text := Formato.Formatar(Telefone, '11912341234 Liga pra mim, meu coração vai te esperar...');
-  Edit1.Text := Formato.Formatar(TituloEleitor, '11112222333344');
-  Edit1.Text := Formato.Formatar(Valor, 'Precinho de banana 1,99');
-  Edit1.Text := Formato.Formatar(VeiculoMercosul, 'N4SUND'); // aqui precisa ser o texto próprio da placa pois aceita caracteres alfanuméricos
-  Edit1.Text := Formato.Formatar(VeiculoTradicional, 'BRA-1234 Fuscão preto'); // aqui também
+  Edit1.Text := Formato.Formatar(tfDate, '18-10.2023'); // ele vai corrigir o dado inserido e converter pra data
+  Edit1.Text := Formato.Formatar(tfBits, '1321687465143251968541981');
+  Edit1.Text := Formato.Formatar(tfCartao, '1234 5678 9abc def0'); 
+  Edit1.Text := Formato.Formatar(tfCEP, '11,001/970'); 
+  Edit1.Text := Formato.Formatar(tfCEST, 'abacaxi 9900011');
+  Edit1.Text := Formato.Formatar(tfCFOP, 'suco de caju 1234');
+  Edit1.Text := Formato.Formatar(tfCNH, '1234789AB56');
+  Edit1.Text := Formato.Formatar(tfCNPJ, '99333222555544 s/a');
+  Edit1.Text := Formato.Formatar(tfCPF, 'Foragido 11122217113');
+  Edit1.Text := Formato.Formatar(tfCREA, '1112223334 Pedreiro');
+  Edit1.Text := Formato.Formatar(tfCRM, 'Dr Braulio 123456', TUF.RJ);
+  Edit1.Text := Formato.Formatar(tfDinheiro, 'Devo a mim mesmo 123456');
+  Edit1.Text := Formato.Formatar(tfHora, 'Está atrasado em 123456');
+  Edit1.Text := Formato.Formatar(tfHoraCurta, 'Hora do Chá 0420');
+  Edit1.Text := Formato.Formatar(tfInscricaoEstadual, '111222333444', TUF.SP);
+  Edit1.Text := Formato.Formatar(tfNCM, 'Mercadoria que paga menos: 12342233');
+  Edit1.Text := Formato.Formatar(tfOAB, 'Pra você é DR. 234567', TUF.DF);
+  Edit1.Text := Formato.Formatar(tfPeso, 'Tenho que emagrecer 1234 KG');
+  Edit1.Text := Formato.Formatar(tfPorcentagem, 'Imposto de 999,99');
+  Edit1.Text := Formato.Formatar(tfTelefone, '11912341234 Liga pra mim, meu coração vai te esperar...');
+  Edit1.Text := Formato.Formatar(tfTituloEleitor, '11112222333344');
+  Edit1.Text := Formato.Formatar(tfValor, 'Precinho de banana 1,99');
+  Edit1.Text := Formato.Formatar(tfVeiculoMercosul, 'N4SUND'); // aqui precisa ser o texto próprio da placa pois aceita caracteres alfanuméricos
+  Edit1.Text := Formato.Formatar(tfVeiculoTradicional, 'BRA-1234 Fuscão preto'); // aqui também
 ```
 </details>
