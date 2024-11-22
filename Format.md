@@ -186,7 +186,7 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
   <tr>
     <th>CNPJ</th>
     <th>tfCNPJ</th>
-    <th>99.999.999/9999-99</th>
+    <th>AA.AAA.AAA/AAAA-99</th>
   </tr>
   <tr>
     <th>CNPJorCPF</th>
