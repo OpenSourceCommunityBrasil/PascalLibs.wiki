@@ -242,8 +242,9 @@ end;
 <pre lang="pascal">procedure TfConfig.CarregaConfig;
 begin
   with TSQLiteConfig.Create do
-  begin
+  try
     LoadForm(Self);
+  finally
     Free;
   end;
 end;
@@ -309,8 +310,9 @@ end;
 procedure TfConfig.SalvaConfig;
 begin
   with TSQLiteConfig.Create do
-  begin
+  try
     SaveForm(Self);
+  finally
     Free;
   end;
 end;
