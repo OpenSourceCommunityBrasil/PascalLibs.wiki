@@ -10,3 +10,5 @@
 # Agradecimentos especiais
 
  ao Humberto Sales pela colaboração no código para buscar carga de CPU no linux.
+
+### Agradecimentos especiais a todos os colaboradores da biblioteca, sem vocês nada disso seria possível! 🤝
