@@ -7,6 +7,7 @@ Welcome to the PascalLibs wiki!
 * [DAO](DAO)
 * [Format](Format)
 * [Log](Log)
+* [Outros](Outros)
 
 # Dedicatória, agradecimentos e afins
 
