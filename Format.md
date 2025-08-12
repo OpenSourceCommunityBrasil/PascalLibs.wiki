@@ -58,6 +58,7 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
         <td>10.4</td>
         <td>11.3</td>
         <td>12.3</td>
+        <td>13.0</td>
     </tr>
     <tr>
         <td rowspan="3">Firemonkey (FMX)</td>
@@ -89,6 +90,7 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
         <td>✔</td>
         <td>✔</td>
         <td>✔</td>
+        <td>❔</td>
     </tr>
     <tr>
         <td rowspan="3">VCL</td>
@@ -119,6 +121,7 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
         <td>✔</td>
         <td>✔</td>
         <td>✔</td>
+        <td>❔</td>
         </tr>
     </tr>
     <tr>
