@@ -127,15 +127,17 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
         <th colspan="8">Versão do Lazarus</th>
     </tr>
     <tr>
-        <td colspan="3"> < 2.0</td>
-        <td colspan="3"> 2.0 ~ 2.9</td>
-        <td colspan="2"> 3.0+</td>
+        <td colspan="2"> < 2.0</td>
+        <td colspan="2"> 2.0 ~ 2.9</td>
+        <td colspan="2"> 3.0 ~ 3.9</td>
+        <td colspan="2"> 4.0+</td>
     </tr>
     <tr>
         <td>LCL</td>
         <td>lclformat</td>
-        <td align="center" colspan="3">❔</td>
-        <td align="center" colspan="3">✔</td>
+        <td align="center" colspan="2">❔</td>
+        <td align="center" colspan="2">✔</td>
+        <td align="center" colspan="2">✔</td>
         <td align="center" colspan="2">✔</td>
     </tr>
 </table>
