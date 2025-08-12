@@ -57,7 +57,7 @@ Classes para auxiliar a formatação de valores em campos de texto e rótulos pa
         <td>10.3</td>
         <td>10.4</td>
         <td>11.3</td>
-        <td>12.2</td>
+        <td>12.3</td>
     </tr>
     <tr>
         <td rowspan="3">Firemonkey (FMX)</td>
