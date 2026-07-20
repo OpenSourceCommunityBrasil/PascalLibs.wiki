@@ -3,7 +3,11 @@
 # JSONUtils
   Classe que unifica todas as funções JSON anteriormente disponíveis no repositório, como DatasetToJSON e JSONSorter, além de adicionar um novo recurso de container para JSON e vice-versa, de forma que você converte uma tela inteira pra JSON ou alimenta uma tela inteira baseado no JSON.
 
-Os controles ainda possuem um tipo de configuração baseado na tag dele, se a tag for -1, ele é ignorado, senão segue a tabela abaixo:
+Os controles ainda possuem um tipo de configuração baseado na tag dele:
+ - se a tag for -1, ele é ignorado
+ - se a tag for 0, usa a propriedade mais comum
+
+senão segue a tabela abaixo:
 
 Controle | Valor da Tag | Propriedade FMX | Propriedade VCL
 -- | :--: | -- | --
