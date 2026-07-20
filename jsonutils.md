@@ -5,7 +5,7 @@
 
 Os controles ainda possuem um tipo de configuração baseado na tag dele, se a tag for -1, ele é ignorado, senão segue a tabela abaixo:
 
-Controle | valor da tag | propriedade do valor no JSON
+Controle | Valor da Tag | Propriedade do valor no JSON
 -- | :--: | --
 TEdit | 0 | Text
 TComboBox | 0 | ItemIndex
