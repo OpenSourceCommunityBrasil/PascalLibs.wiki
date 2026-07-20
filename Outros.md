@@ -1,12 +1,7 @@
 [Home](home) \> Outros
 
 ## Delphi:
-### AndroidUtils
- Classe com funções úteis para uso com desenvolvimento Android, como:
- - Pedir/verificar permissões
- - Abrir um documento ou outra aplicação via Intent
- - Detectar versão do SDK do dispositivo
- - Compartilhar um arquivo com outros aplicativos
+### [AndroidUtils](androidutils)
 
 ### DatasetToJSON
   Classe que serializa um dataset inteiro para JSON, podendo ser uma string (.ToJSON), um objeto (.ToJSONObject), ou um vetor (.ToJSONArray)
